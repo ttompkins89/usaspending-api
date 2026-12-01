@@ -1,9 +1,9 @@
 {
-  "$description": "Generated from https://github.com/fedspendingtransparency/usaspending-website/blob/55d52c6f16d5fec49b754fa273d26caf7687073e/src/_scss/core/_variables.scss. Do not edit by hand.",
+  "$description": "Generated from https://github.com/fedspendingtransparency/usaspending-website/blob/03a950a35b6c9b27617f8ed366e7b649641dd652/src/_scss/core/_variables.scss. Do not edit by hand.",
   "source": {
     "repo": "https://github.com/fedspendingtransparency/usaspending-website",
     "file": "src/_scss/core/_variables.scss",
-    "sha": "55d52c6f16d5fec49b754fa273d26caf7687073e"
+    "sha": "03a950a35b6c9b27617f8ed366e7b649641dd652"
   },
   "color": {
     "red-warm-20v": {
